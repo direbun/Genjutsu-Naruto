@@ -1,0 +1,33 @@
+{
+  "id": "naruto-gen-jutsu-checker",
+  "title": "Naruto Gen Jutsu Checker",
+  "version": "1.1.3",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "flags": {
+    "canUpload": true
+  },
+  "description": "Configure degrees of success on Naruto 5e genjutsu and show each target's saving throw outcome in chat.",
+  "esmodules": [
+    "genjutsu.mjs"
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "n5eb",
+        "type": "system"
+      }
+    ],
+    "recommends": [
+      {
+        "id": "midi-qol",
+        "type": "module"
+      }
+    ]
+  },
+  "url": "https://github.com/direbun/Genjutsu-Naruto",
+  "manifest": "https://raw.githubusercontent.com/direbun/Genjutsu-Naruto/main/module.json",
+  "download": "https://raw.githubusercontent.com/direbun/Genjutsu-Naruto/refs/tags/v1.1.3/genjutsu-naruto.zip"
+}
